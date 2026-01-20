@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArasOS - Windows 11</title>
+    <style>
+        body { 
+            background: url('https://wallpaperaccess.com/full/5818306.jpg') no-repeat center center fixed; 
+            background-size: cover; margin: 0; overflow: hidden; font-family: 'Segoe UI', sans-serif;
+        }
+        .taskbar { 
+            position: fixed; bottom: 0; width: 100%; height: 48px; 
+            background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(15px);
+            display: flex; justify-content: center; align-items: center; z-index: 100;
+        }
+        .desktop { padding: 30px; display: flex; flex-direction: column; gap: 25px; }
+        .icon { width: 80px; text-align: center; color: white; cursor: pointer; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); }
+        .icon img { width: 55px; margin-bottom: 5px; }
+        .start-btn { width: 32px; height: 32px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="desktop">
+        <div class="icon" onclick="setupBaslat()">
+            <img src="https://cdn-icons-png.flaticon.com/512/3437/3437318.png">
+            <div>Setup Kur</div>
+        </div>
+    </div>
+    <div class="taskbar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" class="start-btn" onclick="alert('ArasOS Başlat Menüsü!')">
+    </div>
+    <script>
+        function setupBaslat() {
+            let program = prompt("Yüklemek istediğin programın adını yaz:");
+            if(program) {
+                alert(program + " kuruluyor...");
+                setTimeout(() => { alert(program + " başarıyla kuruldu! ArasOS hazır."); }, 2000);
+            }
+        }
+    </script>
+</body>
+</html>
+
+
